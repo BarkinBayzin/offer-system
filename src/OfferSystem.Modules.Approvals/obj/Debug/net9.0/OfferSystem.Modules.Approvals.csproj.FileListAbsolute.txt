@@ -1,0 +1,11 @@
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\bin\Debug\net9.0\OfferSystem.Modules.Approvals.deps.json
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\bin\Debug\net9.0\OfferSystem.Modules.Approvals.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\bin\Debug\net9.0\OfferSystem.Modules.Approvals.pdb
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\OfferSystem.Modules.Approvals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\OfferSystem.Modules.Approvals.AssemblyInfoInputs.cache
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\OfferSystem.Modules.Approvals.AssemblyInfo.cs
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\OfferSystem.Modules.Approvals.csproj.CoreCompileInputs.cache
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\OfferSystem.Modules.Approvals.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\refint\OfferSystem.Modules.Approvals.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\OfferSystem.Modules.Approvals.pdb
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Approvals\obj\Debug\net9.0\ref\OfferSystem.Modules.Approvals.dll

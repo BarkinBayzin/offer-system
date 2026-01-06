@@ -1,0 +1,56 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: offer_postgres
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: app
+      POSTGRES_DB: offersystem
+    ports:
+      - "5432:5432"
+    volumes:
+      - offer_pgdata:/var/lib/postgresql/data
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: offer_rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: app
+      RABBITMQ_DEFAULT_PASS: app
+
+  offersystem_api:
+    build:
+      context: .
+      dockerfile: src/OfferSystem.Api/Dockerfile
+    container_name: offersystem_api
+    environment:
+      ASPNETCORE_URLS: http://0.0.0.0:5175
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Default: Host=postgres;Port=5432;Database=offersystem;Username=app;Password=app
+      RabbitMq__Host: rabbitmq
+      RabbitMq__Port: 5672
+      RabbitMq__User: app
+      RabbitMq__Pass: app
+    ports:
+      - "5175:5175"
+    depends_on:
+      - postgres
+      - rabbitmq
+
+  offersystem_ui:
+    build:
+      context: web/app
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: http://localhost:5175
+    container_name: offersystem_ui
+    ports:
+      - "5173:80"
+    depends_on:
+      - offersystem_api
+
+volumes:
+  offer_pgdata:

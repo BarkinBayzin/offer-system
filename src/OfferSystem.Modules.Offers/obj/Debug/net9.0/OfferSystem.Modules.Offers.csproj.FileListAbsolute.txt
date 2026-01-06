@@ -1,0 +1,11 @@
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\bin\Debug\net9.0\OfferSystem.Modules.Offers.deps.json
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\bin\Debug\net9.0\OfferSystem.Modules.Offers.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\bin\Debug\net9.0\OfferSystem.Modules.Offers.pdb
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\OfferSystem.Modules.Offers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\OfferSystem.Modules.Offers.AssemblyInfoInputs.cache
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\OfferSystem.Modules.Offers.AssemblyInfo.cs
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\OfferSystem.Modules.Offers.csproj.CoreCompileInputs.cache
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\OfferSystem.Modules.Offers.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\refint\OfferSystem.Modules.Offers.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\OfferSystem.Modules.Offers.pdb
+C:\Users\bayzi\offer-system\src\OfferSystem.Modules.Offers\obj\Debug\net9.0\ref\OfferSystem.Modules.Offers.dll

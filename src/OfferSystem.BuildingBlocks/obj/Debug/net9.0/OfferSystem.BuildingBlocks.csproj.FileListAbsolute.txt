@@ -1,0 +1,12 @@
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\bin\Debug\net9.0\OfferSystem.BuildingBlocks.deps.json
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\bin\Debug\net9.0\OfferSystem.BuildingBlocks.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\bin\Debug\net9.0\OfferSystem.BuildingBlocks.pdb
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\OfferSystem.BuildingBlocks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\OfferSystem.BuildingBlocks.AssemblyInfoInputs.cache
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\OfferSystem.BuildingBlocks.AssemblyInfo.cs
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\OfferSystem.BuildingBlocks.csproj.CoreCompileInputs.cache
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\OfferSystem.BuildingBlocks.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\refint\OfferSystem.BuildingBlocks.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\OfferSystem.BuildingBlocks.pdb
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\ref\OfferSystem.BuildingBlocks.dll
+C:\Users\bayzi\offer-system\src\OfferSystem.BuildingBlocks\obj\Debug\net9.0\OfferSystem.BuildingBlocks.csproj.AssemblyReference.cache
